@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+requests
+xmltodict
+python-telegram-bot==20.7
